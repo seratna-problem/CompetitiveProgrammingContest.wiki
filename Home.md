@@ -1,0 +1,3 @@
+Welcome to the CompetitiveProgrammingContest wiki!
+# CompetitiveProgrammingContest について
+競技プログラミングのサイトで解いた問題のコードを置くリポジトリです
